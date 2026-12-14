@@ -1,0 +1,7 @@
+# Entrega III - Git / GitHub / Estratègia de feina 
+
+**Nom:** Kyrylo Tarasiuk
+
+**Data:** 14/12/2026
+
+**Descripció:** GitHub como herramienta de gestión de repositorios en Clous y Visual Studio Code como herramienta de trabajo local.
