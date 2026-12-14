@@ -9,3 +9,7 @@
 ## Branca work
 
 Canvis realitzats durant la primera fase de treball.
+
+## Branca final
+
+Canvis realitzats durant la segona fase de treball.
