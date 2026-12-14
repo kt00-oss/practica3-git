@@ -9,3 +9,7 @@
 ## Branca work
 
 Canvis realitzats durant la primera fase de treball.
+
+## Actualització remota
+
+Сanvi realitzat directament al repositori remot.
