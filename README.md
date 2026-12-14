@@ -5,3 +5,7 @@
 **Data:** 14/12/2026
 
 **Descripció:** GitHub como herramienta de gestión de repositorios en Clous y Visual Studio Code como herramienta de trabajo local.
+
+## Branca work
+
+Canvis realitzats durant la primera fase de treball.
