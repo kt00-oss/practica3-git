@@ -13,3 +13,6 @@ Canvis realitzats durant la primera fase de treball.
 ## Actualització remota
 
 Сanvi realitzat directament al repositori remot.
+## Branca final
+
+Canvis realitzats durant la segona fase de treball.
